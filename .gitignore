@@ -1,0 +1,4 @@
+*.o
+*.exe
+score
+bin/

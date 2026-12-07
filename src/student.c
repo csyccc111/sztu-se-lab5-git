@@ -14,6 +14,10 @@ int student_add(int id, const char *name, double score)
 {
     if (count >= MAX_STUDENTS)
         return -1;
+    if (id <= 0 || name == NULL || name[0] == '\0')
+        return -2;
+    if (score < 0.0 || score > 100.0)
+        return -3;
 
     students[count].id = id;
     snprintf(students[count].name, NAME_LEN, "%s", name);

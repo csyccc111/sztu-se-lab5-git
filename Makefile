@@ -1,6 +1,6 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c11 -Iinclude
-TARGET = score
+TARGET = score.exe
 SRCS = src/main.c src/student.c
 
 all: $(TARGET)

@@ -29,6 +29,17 @@ const Student *student_at(int index)
     return &students[index];
 }
 
+double student_average(void)
+{
+    if (count == 0)
+        return 0.0;
+
+    double sum = 0.0;
+    for (int i = 0; i < count; i++)
+        sum += students[i].score;
+    return sum / count;
+}
+
 void student_list(void)
 {
     for (int i = 0; i < count; i++) {

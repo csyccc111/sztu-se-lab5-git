@@ -13,6 +13,7 @@ typedef struct {
 int student_count(void);
 int student_add(int id, const char *name, double score);
 const Student *student_at(int index);
+double student_average(void);
 void student_list(void);
 
 #endif

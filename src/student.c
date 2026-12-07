@@ -60,7 +60,7 @@ double student_max(void)
 void student_list(void)
 {
     for (int i = 0; i < count; i++) {
-        printf("%d\t%s\t%.1f\n",
+        printf("%-8d %-12s %6.1f\n",
                students[i].id, students[i].name, students[i].score);
     }
 }

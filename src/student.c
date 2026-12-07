@@ -40,6 +40,19 @@ double student_average(void)
     return sum / count;
 }
 
+double student_max(void)
+{
+    if (count == 0)
+        return 0.0;
+
+    double max = students[0].score;
+    for (int i = 1; i < count; i++) {
+        if (students[i].score > max)
+            max = students[i].score;
+    }
+    return max;
+}
+
 void student_list(void)
 {
     for (int i = 0; i < count; i++) {
